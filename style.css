@@ -4,7 +4,13 @@ body
     background-color: rgb(255, 255, 255);
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
+<<<<<<< HEAD
 }
 p{
     align-items: center;
+=======
+    a{
+        text-decoration: none;
+    }
+>>>>>>> feature/new-page
 }
